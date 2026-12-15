@@ -30,6 +30,7 @@ BigCat 人工维护的「值得逐本精读」清单。routine 每次挑**编号
 - 17: 《哥德尔、艾舍尔、巴赫》— 侯世达 — 自指、怪圈与「我」如何从无意义中涌现
 - 18a: 《时间的秩序》— 卡洛·罗韦利 — 从物理上拆解：时间也许并不存在
 - 18b: 《Helgoland（赫尔戈兰）》— 卡洛·罗韦利 — 量子力学的「关系性诠释」：物无自性、只在相互作用中存在，并与龙树中观「缘起性空」遥相印证（与 #18a 同作者）
+<!-- #19 号位因原《Helgoland》与 #18 合并为 18a/18b 而空出，不再补 -->
 - 20: 《being you（成为你）》— 安尼尔·赛斯 — 意识是大脑「受控的幻觉」：唯识的当代神经科学版
 - 21: 《乡土中国》— 费孝通 — 差序格局：读懂中国社会的底层结构
 - 22: 《万历十五年》— 黄仁宇 — 从一个平淡之年看一个文明的制度性困局
@@ -194,9 +195,15 @@ BigCat 人工维护的「值得逐本精读」清单。routine 每次挑**编号
 - 158: 《无穷的开始》(The Beginning of Infinity) — 戴维·多伊奇 — 进步来自「好的解释」——难以随意改动的解释；错误永远可纠正，所以知识增长没有上限（并入《真实世界的脉络》(The Fabric of Reality)：多世界量子力学、波普尔认识论、计算理论、进化论四根支柱；写时须讲清多世界诠释与「好的解释」标准在学界并非共识）
 - 159: 《历史的教训》(The Lessons of History) — 威尔·杜兰特 & 阿里尔·杜兰特 — 写完十一卷《文明的故事》后的百页总结：历史是生物学的一部分（竞争、选择、繁殖），财富集中会周期性地被暴力或和平的再分配打散——一本极短却覆盖极广的历史规律书（并入同作者《哲学的故事》(The Story of Philosophy)；纳瓦尔书单）
 - 160: 《合作的进化》(The Evolution of Cooperation) — 罗伯特·阿克塞尔罗德 — 囚徒困境锦标赛里，最简单的「一报还一报」赢了：善意、可报复、肯原谅、清晰；只要「未来的阴影」够长，自私者之间也能长出合作（一战战壕里的「自己活也让别人活」）（并入博弈论入门《The Compleat Strategyst》；纳瓦尔书单）
-- 161: 《悉达多》(Siddhartha) — 赫尔曼·黑塞 — 一个婆罗门之子拒绝了所有导师（包括佛陀本人），走过苦行、情欲与财富，最后在河边自己悟到：智慧无法被传授，只能被亲历（纳瓦尔说他送出最多的一本书）
+- 161: 《悉达多》(Siddhartha) — 赫尔曼·黑塞 — 一个婆罗门之子拒绝了所有导师（包括佛陀本人），走过苦行、情欲与财富，最后在河边自己悟到：智慧无法被传授，只能被亲历（纳瓦尔说他送出最多的一本书；已发布 read161，注：亦见 novel-deepread，属历史跨站重叠）
 - 162: 《先知》(The Prophet) — 纪伯伦 — 一位先知临行前回答城里人的问题：爱、婚姻、孩子、工作、金钱、自由、死亡，二十多篇散文诗写成一部不属于任何宗派的「现代经书」（纳瓦尔书单）
 - 163: 《道德书简》(Letters from a Stoic / Epistulae Morales ad Lucilium) — 塞涅卡 — 晚年写给友人卢基里乌斯的一百二十多封信：时间是唯一真正属于你的东西、预演不幸、死亡天天都在发生——斯多葛哲学最亲切的实践版（纳瓦尔说《The Tao of Seneca》是他听得最多的有声书）
+
+> **2026-12 五轮精补（核心盲区 P0）**：全库 290+ 本书高度成熟，严格克制不强行扩充，仅补齐 3 个结构性硬盲区（主清单 #164–166：中观哲学原典、因果推断与数学方法论、香农信息论）；另有 3 本 2023.11/2024–2025.11 诺奖级与一线科研综合按「未过时间关放清单外」原则置于清单外末尾。
+
+- 164: 《中论》(Mūlamadhyamakakārikā) — 龙树（Nāgārjuna） — 以严密归谬法与四句破彻底拆解「自性」：缘起性空不是虚无，而是万物无独立本质、唯在因缘关系中成立——补齐 #18b《赫尔戈兰》、#73《具身心智》、#83《金刚经》反复征引却缺席的中观哲学原典
+- 165: 《为什么：关于因果关系的新科学》(The Book of Why: The New Science of Cause and Effect) — Judea Pearl & Dana Mackenzie — 因果之梯（关联 → 干预 do-算子 → 反事实）与结构因果图：给 #99 休谟「因果只是习惯」以现代数学回答，并划清当前纯关联式统计与大模型的推理上限
+- 166: 《信息简史》(The Information: A History, a Theory, a Flood) — James Gleick — 从非洲鼓语到香农信息熵、图灵计算、麦克斯韦妖与 DNA 编码：信息作为与物质、能量并列的底层实体，打通物理、生物与计算的公共底座
 
 ## 清单外 · 临时想读（off-list · 不编号）
 
@@ -208,146 +215,156 @@ BigCat 人工维护的「值得逐本精读」清单。routine 每次挑**编号
 - ✓ 《ROAR》&《Next Level》— Stacy Sims — 女性不是缩小版男性，一生怎么练怎么吃〔roar-next-level-read902〕
 - ✓ 《Radical Candor 坦诚相待》— Kim Scott — 又关心人，又敢当面指出问题〔radical-candor-read903〕
 - ✓ 《An Elegant Puzzle 一道优雅的难题》— Will Larson — 用系统思维管一个工程组织〔elegant-puzzle-read904〕
-- 《High Output Management》— Andy Grove — 科技管理的祖师爷：产出导向与「经理的杠杆率」
-- 《The Manager's Path》— Camille Fournier — 从 tech lead 到 VP，每一层带人怎么做
-- 《The Making of a Manager》— Julie Zhuo — 新经理第一年的第一手手册
-- 《Staff Engineer》— Will Larson — 不走管理、走资深技术专家线：Staff+ 工程师怎么定位与晋升
-- 《The Great CEO Within》— Matt Mochary — 硅谷高管教练手册：极其操作化的公司运营 playbook
-- 《Turn the Ship Around!》— David Marquet — 核潜艇长的「授权式领导」：把执行者变成主人
-- 《Multipliers 乘数效应》— Liz Wiseman — 有的领导让手下人变聪明（乘数型），有的让人变笨（削减型）：五组对照行为与「无心的削减者」——判断一位老板、也检查自己
-- 《The Effective Executive 卓有成效的管理者》— Peter F. Drucker — 管理者的有效性可以学：管时间、问贡献、用人所长、要事优先、少而精的决策——放大 scope 前先放大自己
-- 《The Progress Principle 进步原则》— Teresa Amabile & Steven Kramer — 1.2 万篇员工日记：最能点燃一天工作的，是在有意义的事上取得进展；并入 Daniel Pink《Drive》(2009) 作对照：自主、精通、目的三要素的通俗版（自我决定理论）
-- 《Measure What Matters》— John Doerr — OKR 圣经：目标与关键结果如何驱动组织聚焦
-- 《The Five Dysfunctions of a Team》— Patrick Lencioni — 团队失灵的五层：从缺乏信任到无视结果
-- 《Team of Teams》— Stanley McChrystal — 规模化下的指挥与自治：让大组织像小团队一样敏捷
-- 《Think Again》— Adam Grant — 重新思考的力量：像科学家一样乐于质疑自己的观点
-- 《The Staff Engineer's Path》— Tanya Reilly — Staff+ 到了之后具体怎么做：大局观、把事推成、带起周围人
-- 《The Software Engineer's Guidebook》— Gergely Orosz — 从 senior 到 staff 的成长地图，贴近当下大厂现实
-- 《The Effective Engineer》— Edmond Lau — 用「杠杆率」思考：把精力投在回报最高的地方
-- 《Team Topologies》— Matthew Skelton & Manuel Pais — 团队与系统边界怎么切：康威定律的实操版
-- 《The First 90 Days》— Michael Watkins — 新 leader 接手的局面分五种（STARS：新创、扭转、加速增长、重新对齐、保持成功），先诊断局面再出手：读懂新官为什么常在头几个月动结构
-- 《ReOrg: How to Get It Right》— Stephen Heidari-Robinson & Suzanne Heywood — 多数重组没能按时兑现预期价值：从高层视角拆开一次 reorg 从定目标到落地的完整流程与常见失败点（**并入**两人 2016 年 HBR 文章《Getting Reorgs Right》）
-- 《Accelerate》— Nicole Forsgren / Jez Humble / Gene Kim — 用 DORA 指标把「工程效能」讲成科学
-- 《The Software Architect Elevator》— Gregor Hohpe — Principal/架构师在「顶楼(战略)与机房(代码)」之间坐电梯来回
-- 《Thinking in Systems》— Donella Meadows — 系统思维与「杠杆点」：Principal 看组织与技术系统的心智模型
-- 《Good Strategy Bad Strategy》— Richard Rumelt — 什么是真策略、什么是废话式策略：专治 OKR 空话
-- 《Superforecasting》— Philip Tetlock & Dan Gardner — 高不确定下的校准判断：怎样把预测做成一门手艺
-- 《Atomic Habits（掌控习惯）》— James Clear — 1% 复利、四条行为定律、环境与身份设计：习惯养成最实用的手册
-- 《The Power of Habit（习惯的力量）》— Charles Duhigg — 习惯回路 cue-routine-reward、关键习惯：故事精彩的习惯经典
-- 《The Willpower Instinct（自控力）》— Kelly McGonigal — 「我要/我不要/我想要」三种力、道德许可、自我关怀：斯坦福自控课
-- 《Good Habits, Bad Habits》— Wendy Wood — 43% 的行为是习惯：靠情境与摩擦力，而非意志力（最严谨的一本）
-- ✓ 《Metaphors We Live By 我们赖以生存的隐喻》— George Lakoff & Mark Johnson — 隐喻是思维的骨架、不是修辞〔metaphors-we-live-by-read911〕
-- 《Why Buddhism Is True 为什么佛学是真的》— Robert Wright — 自然选择造出的大脑天生会骗你：用进化心理学证成「无我」与「空」，冥想是看穿这套出厂设定的工具（与 #73《具身心智》同一交汇点，但走的是进化论而非现象学的路）
+- ✓ 《High Output Management》— Andy Grove — 科技管理的祖师爷：产出导向与「经理的杠杆率」
+- ✓ 《The Manager's Path》— Camille Fournier — 从 tech lead 到 VP，每一层带人怎么做
+- ✓ 《The Making of a Manager》— Julie Zhuo — 新经理第一年的第一手手册〔making-of-a-manager-read911；注：与下方《Metaphors We Live By》历史共用 read911 编号，已上线 URL 保持不动〕
+- ✓ 《Staff Engineer》— Will Larson — 不走管理、走资深技术专家线：Staff+ 工程师怎么定位与晋升
+- ✓ 《The Great CEO Within》— Matt Mochary — 硅谷高管教练手册：极其操作化的公司运营 playbook
+- ✓ 《Turn the Ship Around!》— David Marquet — 核潜艇长的「授权式领导」：把执行者变成主人
+- ✓ 《Multipliers 乘数效应》— Liz Wiseman — 有的领导让手下人变聪明（乘数型），有的让人变笨（削减型）：五组对照行为与「无心的削减者」——判断一位老板、也检查自己
+- ✓ 《The Effective Executive 卓有成效的管理者》— Peter F. Drucker — 管理者的有效性可以学：管时间、问贡献、用人所长、要事优先、少而精的决策——放大 scope 前先放大自己
+- ✓ 《The Progress Principle 进步原则》— Teresa Amabile & Steven Kramer — 1.2 万篇员工日记：最能点燃一天工作的，是在有意义的事上取得进展；并入 Daniel Pink《Drive》(2009) 作对照：自主、精通、目的三要素的通俗版（自我决定理论）
+- ✓ 《Measure What Matters》— John Doerr — OKR 圣经：目标与关键结果如何驱动组织聚焦
+- ✓ 《The Five Dysfunctions of a Team》— Patrick Lencioni — 团队失灵的五层：从缺乏信任到无视结果
+- ✓ 《Team of Teams》— Stanley McChrystal — 规模化下的指挥与自治：让大组织像小团队一样敏捷
+- ✓ 《Think Again》— Adam Grant — 重新思考的力量：像科学家一样乐于质疑自己的观点
+- ✓ 《The Staff Engineer's Path》— Tanya Reilly — Staff+ 到了之后具体怎么做：大局观、把事推成、带起周围人
+- ✓ 《The Software Engineer's Guidebook》— Gergely Orosz — 从 senior 到 staff 的成长地图，贴近当下大厂现实
+- ✓ 《The Effective Engineer》— Edmond Lau — 用「杠杆率」思考：把精力投在回报最高的地方
+- ✓ 《Team Topologies》— Matthew Skelton & Manuel Pais — 团队与系统边界怎么切：康威定律的实操版
+- ✓ 《The First 90 Days》— Michael Watkins — 新 leader 接手的局面分五种（STARS：新创、扭转、加速增长、重新对齐、保持成功），先诊断局面再出手：读懂新官为什么常在头几个月动结构
+- ✓ 《ReOrg: How to Get It Right》— Stephen Heidari-Robinson & Suzanne Heywood — 多数重组没能按时兑现预期价值：从高层视角拆开一次 reorg 从定目标到落地的完整流程与常见失败点（**并入**两人 2016 年 HBR 文章《Getting Reorgs Right》）
+- ✓ 《Accelerate》— Nicole Forsgren / Jez Humble / Gene Kim — 用 DORA 指标把「工程效能」讲成科学
+- ✓ 《The Software Architect Elevator》— Gregor Hohpe — Principal/架构师在「顶楼(战略)与机房(代码)」之间坐电梯来回
+- ✓ 《Thinking in Systems》— Donella Meadows — 系统思维与「杠杆点」：Principal 看组织与技术系统的心智模型
+- ✓ 《Good Strategy Bad Strategy》— Richard Rumelt — 什么是真策略、什么是废话式策略：专治 OKR 空话
+- ✓ 《Superforecasting》— Philip Tetlock & Dan Gardner — 高不确定下的校准判断：怎样把预测做成一门手艺
+- ✓ 《Atomic Habits（掌控习惯）》— James Clear — 1% 复利、四条行为定律、环境与身份设计：习惯养成最实用的手册
+- ✓ 《The Power of Habit（习惯的力量）》— Charles Duhigg — 习惯回路 cue-routine-reward、关键习惯：故事精彩的习惯经典
+- ✓ 《The Willpower Instinct（自控力）》— Kelly McGonigal — 「我要/我不要/我想要」三种力、道德许可、自我关怀：斯坦福自控课
+- ✓ 《Good Habits, Bad Habits》— Wendy Wood — 43% 的行为是习惯：靠情境与摩擦力，而非意志力（最严谨的一本）
+- ✓ 《Metaphors We Live By 我们赖以生存的隐喻》— George Lakoff & Mark Johnson — 隐喻是思维的骨架、不是修辞〔metaphors-we-live-by-read911；注：与上方《The Making of a Manager》历史共用 read911 编号，已上线 URL 保持不动〕
+- ✓ 《Why Buddhism Is True 为什么佛学是真的》— Robert Wright — 自然选择造出的大脑天生会骗你：用进化心理学证成「无我」与「空」，冥想是看穿这套出厂设定的工具（与 #73《具身心智》同一交汇点，但走的是进化论而非现象学的路）
+
+<!-- 早期直发补录（已发布 read928–930，早先直接上线未写入 TOPICS，2026-12 补齐以账实相符） -->
+- ✓ 《人生的智慧》(Aphorismen zur Lebensweisheit) — Arthur Schopenhauer — 晚年写给世俗生活的处世箴言：幸福是负的、只能减去痛苦；人的内在构成远胜外在拥有与虚名（与主清单 #69 同作者）〔wisdom-of-life-read928〕
+- ✓ 《渴望生活》(Lust for Life) — Irving Stone — 梵高传记小说：二十七岁从零开始，十年画完一生（注：属早期清单外传记小说，后续小说均走 novel-deepread）〔lust-for-life-read929〕
+- ✓ 《社会性动物》(The Social Animal) — Elliot Aronson — 社会心理学总纲：从众、服从、认知失调与偏见——决定人如何行动的往往不是本性，而是所处情境〔social-animal-read930〕
 
 <!-- 柯维「高效能」系列（清单外） -->
-- 《The 7 Habits of Highly Effective People 高效能人士的七个习惯》— Stephen R. Covey — 从依赖到独立再到互赖：品格伦理压过技巧，先赢自己才谈得上赢别人（**并入**《First Things First 要事第一》的第四代时间管理与四象限、《The 8th Habit 第8个习惯》的「找到自己的心声」——都是七习惯的展开，用一节即可讲清）
-- 《The Speed of Trust 信任的速度》— Stephen M. R. Covey — 信任是可测量的经济变量：信任低则速度慢、成本高（另一位作者、另一个命题，压不进七习惯，单开）
-- 《The 4 Disciplines of Execution 高效能人士的执行4原则》— McChesney / Covey / Huling — 战略如何死在日常事务的漩涡里，以及四条纪律怎么把它捞回来（纯操作手册，与七习惯不重叠，单开）
+- ✓ 《The 7 Habits of Highly Effective People 高效能人士的七个习惯》— Stephen R. Covey — 从依赖到独立再到互赖：品格伦理压过技巧，先赢自己才谈得上赢别人（**并入**《First Things First 要事第一》的第四代时间管理与四象限、《The 8th Habit 第8个习惯》的「找到自己的心声」——都是七习惯的展开，用一节即可讲清）
+- ✓ 《The Speed of Trust 信任的速度》— Stephen M. R. Covey — 信任是可测量的经济变量：信任低则速度慢、成本高（另一位作者、另一个命题，压不进七习惯，单开）
+- ✓ 《The 4 Disciplines of Execution 高效能人士的执行4原则》— McChesney / Covey / Huling — 战略如何死在日常事务的漩涡里，以及四条纪律怎么把它捞回来（纯操作手册，与七习惯不重叠，单开）
 
 <!-- 稻盛和夫（清单外） -->
-- 《活法》(生き方 / A Compass to Fulfillment) — 稻盛和夫 — 人生·工作的结果＝思维方式 × 热情 × 能力，而思维方式可以是负数：「提高心性」为什么是经营的前提（**并入**《干法》(働き方) 的劳动观：把工作做到极致本身就是修行、自燃型的人——同一套哲学换个场景，不另开）
-- 《阿米巴经营》(アメーバ経営 / Amoeba Management) — 稻盛和夫 — 把公司切成几百个独立核算的小单元，用「单位时间核算」让每个人都算自己的账（**并入**《稻盛和夫的实学：经营与会计》：一一对应、双重确认等会计原则——它正是阿米巴得以运转的那半台机器。与《活法》的心性论是两回事，故与之分列）
+- ✓ 《活法》(生き方 / A Compass to Fulfillment) — 稻盛和夫 — 人生·工作的结果＝思维方式 × 热情 × 能力，而思维方式可以是负数：「提高心性」为什么是经营的前提（**并入**《干法》(働き方) 的劳动观：把工作做到极致本身就是修行、自燃型的人——同一套哲学换个场景，不另开）
+- ✓ 《阿米巴经营》(アメーバ経営 / Amoeba Management) — 稻盛和夫 — 把公司切成几百个独立核算的小单元，用「单位时间核算」让每个人都算自己的账（**并入**《稻盛和夫的实学：经营与会计》：一一对应、双重确认等会计原则——它正是阿米巴得以运转的那半台机器。与《活法》的心性论是两回事，故与之分列）
 
 <!-- 健康 · 长寿（清单外） -->
-- 《Ageless Aging》— Maddy Dychtwald — 女性活得更久却病得更久：健康寿命、脑寿命与骨骼肌肉怎么一项项补回来
+- ✓ 《Ageless Aging》— Maddy Dychtwald — 女性活得更久却病得更久：健康寿命、脑寿命与骨骼肌肉怎么一项项补回来
 
 <!-- 奖项筛出（FT 商业书奖 / Baillie Gifford 非虚构奖；只取「概念书」、且已过时间关的，叙事纪实类一律不取） -->
-- 《Poor Economics 贫穷的本质》— Abhijit Banerjee & Esther Duflo — 穷人的每个「不理性」决定背后，都有一笔外人没看见的账（FT 2011）
-- 《Capital in the Twenty-First Century 21世纪资本论》— Thomas Piketty — r > g：只要资本回报跑赢经济增长，不平等就会自动回来（FT 2014）
-- 《Fault Lines》— Raghuram Rajan — 金融危机不是意外：信贷被用来填平社会断层，直到系统裂开（FT 2010）
-- 《Invisible Women 看不见的女性》— Caroline Criado Perez — 默认的人是男人：数据缺口如何把一半人口设计成异常值（FT 2019）
-- 《East West Street》— Philippe Sands — 灭绝种族罪与危害人类罪同时诞生：该保护群体，还是保护个人（Baillie Gifford 2016）
-- 《NeuroTribes》— Steve Silberman — 自闭症史与神经多样性：把「缺陷清单」重看成人类大脑的变异谱（Baillie Gifford 2015）
+- ✓ 《Poor Economics 贫穷的本质》— Abhijit Banerjee & Esther Duflo — 穷人的每个「不理性」决定背后，都有一笔外人没看见的账（FT 2011）
+- ✓ 《Capital in the Twenty-First Century 21世纪资本论》— Thomas Piketty — r > g：只要资本回报跑赢经济增长，不平等就会自动回来（FT 2014）
+- ✓ 《Fault Lines》— Raghuram Rajan — 金融危机不是意外：信贷被用来填平社会断层，直到系统裂开（FT 2010）
+- ✓ 《Invisible Women 看不见的女性》— Caroline Criado Perez — 默认的人是男人：数据缺口如何把一半人口设计成异常值（FT 2019）
+- ✓ 《East West Street》— Philippe Sands — 灭绝种族罪与危害人类罪同时诞生：该保护群体，还是保护个人（Baillie Gifford 2016）
+- ✓ 《NeuroTribes》— Steve Silberman — 自闭症史与神经多样性：把「缺陷清单」重看成人类大脑的变异谱（Baillie Gifford 2015）
 
 <!-- 长销筛出（NYT how-to 分榜累计周数 + 口碑网络；只取有硬核心机制、兑水少的实用非虚构） -->
-- 《Getting to Yes 谈判力》— Roger Fisher & William Ury — 别在立场上讨价还价，去谈立场背后的利益；BATNA 决定你真正的底气（1981 年至今不倒）
-- 《Never Split the Difference 掌控谈话》— Chris Voss — 折中是双输：用标注、镜像与校准问题，逼出那句「对，就是这样」（FBI 人质谈判版，与《谈判力》正好对打）
-- 《Nonviolent Communication 非暴力沟通》— Marshall Rosenberg — 观察、感受、需要、请求：把每一句评判翻译回它背后没被满足的需要
-- 《Influence 影响力》— Robert Cialdini — 互惠、承诺一致、社会认同、喜好、权威、稀缺：六种自动生效的武器，知道了也照样中招
-- 《Deep Work 深度工作》— Cal Newport — 注意力残留：切换一次任务，后半天的脑子就不再完整属于你
-- 《Getting Things Done 搞定》— David Allen — 大脑是用来想的不是用来记的：把所有承诺清出脑子、变成「下一步行动」
-- 《Four Thousand Weeks 四千周》— Oliver Burkeman — 时间管理的真相是承认做不完：有限性不是失败，是起点
-- 《Mindset 终身成长》— Carol Dweck — 固定型与成长型思维，以及它在教育界被高估了多少（干预效果的复现争议要一并讲）
-- 《The Body Keeps the Score 身体从未忘记》— Bessel van der Kolk — 创伤不存在记忆里、存在身体里（长销近 300 周，但对「创伤」定义的扩张与部分疗法的证据强度争议很大）
-- 《Protocols: An Operating Manual for the Human Body》— Andrew Huberman — 睡眠、光照、运动、专注：把神经科学拆成一套可执行的日常协议（2026 新书、尚未过时间关；写时务必把「把初步研究讲成确定结论」这一类批评一并讲透）
-- 《The Psychology of Money 金钱心理学》— Morgan Housel — 财富是你没花掉的那部分钱：理财拼的不是聪明而是行为——合理胜过理性、复利要的是时间而非收益率、运气与风险是同一枚硬币（注意与丹·艾瑞里同中文名的《Dollars and Sense》区分，此处指 Housel 这本）
-- 《Crucial Conversations 关键对话》— Kerry Patterson / Joseph Grenny / Ron McMillan / Al Switzler — 风险高、情绪强、观点对立的那几分钟怎么不崩：安全感一丢，人就只剩沉默或攻击；你生气是因为你给事实编了个故事
-- 《Profits, Prophets, Coaches and Kings: (When) Do Leaders Matter?》— Jared Diamond — 写了一辈子「地理与环境决定文明」的人回头问：个人领导者到底在什么条件下才真正起作用？横跨政治、商业、体育、宗教（2026 新书；写时须与《枪炮、病菌与钢铁》read4、《崩溃》read4b 对照——这是戴蒙德对自己结构论的一次修正还是补充）
-- 《Secrets to Winning at Office Politics》— Marie G. McIntyre — 职场政治不是脏活而是影响力的经营：分清组织里的权力从哪来、按「赢-赢」而非零和去争取目标，并识破那些毁掉自己声誉的政治自杀行为（组织心理学家写的「正派政治」手册）
-- 《The Office Politics Handbook: Winning the Game of Power and Politics at Work》— Jack Godwin — 政治学家把权力、联盟与正当性这套政治学工具搬进办公室：职场本来就是一个小政体（与上一条 McIntyre 同题，但走政治学而非组织心理学的路，故分列）
-- 《Power: Why Some People Have It—and Others Don't》— Jeffrey Pfeffer — 斯坦福组织行为学者的现实主义：工作做得好没你想的那么管用，权力来自资源、关系与可见度（**并入**同作者 2022 年《7 Rules of Power》；写时须讲清它与 McIntyre「赢-赢」政治观的对立，以及由此引出的伦理争议）
-- 《Leadership and Self-Deception 领导与自欺》— The Arbinger Institute — 「自我背叛」与「盒子」：当你违背自己「该为别人做点什么」的直觉，就会开始给自己找理由、把别人看成物件而非人——问题从此出在你身上，而你看不见（**并入**同机构续作《The Anatomy of Peace 化解冲突》：同一套「盒子」理论从职场搬到家庭与冲突，用一节即可讲清）
+- ✓ 《Getting to Yes 谈判力》— Roger Fisher & William Ury — 别在立场上讨价还价，去谈立场背后的利益；BATNA 决定你真正的底气（1981 年至今不倒）
+- ✓ 《Never Split the Difference 掌控谈话》— Chris Voss — 折中是双输：用标注、镜像与校准问题，逼出那句「对，就是这样」（FBI 人质谈判版，与《谈判力》正好对打）
+- ✓ 《Nonviolent Communication 非暴力沟通》— Marshall Rosenberg — 观察、感受、需要、请求：把每一句评判翻译回它背后没被满足的需要
+- ✓ 《Influence 影响力》— Robert Cialdini — 互惠、承诺一致、社会认同、喜好、权威、稀缺：六种自动生效的武器，知道了也照样中招
+- ✓ 《Deep Work 深度工作》— Cal Newport — 注意力残留：切换一次任务，后半天的脑子就不再完整属于你
+- ✓ 《Getting Things Done 搞定》— David Allen — 大脑是用来想的不是用来记的：把所有承诺清出脑子、变成「下一步行动」
+- ✓ 《Four Thousand Weeks 四千周》— Oliver Burkeman — 时间管理的真相是承认做不完：有限性不是失败，是起点
+- ✓ 《Mindset 终身成长》— Carol Dweck — 固定型与成长型思维，以及它在教育界被高估了多少（干预效果的复现争议要一并讲）
+- ✓ 《The Body Keeps the Score 身体从未忘记》— Bessel van der Kolk — 创伤不存在记忆里、存在身体里（长销近 300 周，但对「创伤」定义的扩张与部分疗法的证据强度争议很大）
+- ✓ 《Protocols: An Operating Manual for the Human Body》— Andrew Huberman — 睡眠、光照、运动、专注：把神经科学拆成一套可执行的日常协议（2026 新书、尚未过时间关；写时务必把「把初步研究讲成确定结论」这一类批评一并讲透）
+- ✓ 《The Psychology of Money 金钱心理学》— Morgan Housel — 财富是你没花掉的那部分钱：理财拼的不是聪明而是行为——合理胜过理性、复利要的是时间而非收益率、运气与风险是同一枚硬币（注意与丹·艾瑞里同中文名的《Dollars and Sense》区分，此处指 Housel 这本）
+- ✓ 《Crucial Conversations 关键对话》— Kerry Patterson / Joseph Grenny / Ron McMillan / Al Switzler — 风险高、情绪强、观点对立的那几分钟怎么不崩：安全感一丢，人就只剩沉默或攻击；你生气是因为你给事实编了个故事
+- ✓ 《Profits, Prophets, Coaches and Kings: (When) Do Leaders Matter?》— Jared Diamond — 写了一辈子「地理与环境决定文明」的人回头问：个人领导者到底在什么条件下才真正起作用？横跨政治、商业、体育、宗教（2026 新书；写时须与《枪炮、病菌与钢铁》read4、《崩溃》read4b 对照——这是戴蒙德对自己结构论的一次修正还是补充）
+- ✓ 《Secrets to Winning at Office Politics》— Marie G. McIntyre — 职场政治不是脏活而是影响力的经营：分清组织里的权力从哪来、按「赢-赢」而非零和去争取目标，并识破那些毁掉自己声誉的政治自杀行为（组织心理学家写的「正派政治」手册）
+- ✓ 《The Office Politics Handbook: Winning the Game of Power and Politics at Work》— Jack Godwin — 政治学家把权力、联盟与正当性这套政治学工具搬进办公室：职场本来就是一个小政体（与上一条 McIntyre 同题，但走政治学而非组织心理学的路，故分列）
+- ✓ 《Power: Why Some People Have It—and Others Don't》— Jeffrey Pfeffer — 斯坦福组织行为学者的现实主义：工作做得好没你想的那么管用，权力来自资源、关系与可见度（**并入**同作者 2022 年《7 Rules of Power》；写时须讲清它与 McIntyre「赢-赢」政治观的对立，以及由此引出的伦理争议）
+- ✓ 《Leadership and Self-Deception 领导与自欺》— The Arbinger Institute — 「自我背叛」与「盒子」：当你违背自己「该为别人做点什么」的直觉，就会开始给自己找理由、把别人看成物件而非人——问题从此出在你身上，而你看不见（**并入**同机构续作《The Anatomy of Peace 化解冲突》：同一套「盒子」理论从职场搬到家庭与冲突，用一节即可讲清）
 
 <!-- 组织 · 文化 · 行为（清单外） -->
-- 《Organizational Culture and Leadership 组织文化与领导力》— Edgar H. Schein — 文化有三层：看得见的人造物、嘴上宣称的价值观、没人说出口的基本假设——真正驱动组织行为的是最底下那层，而领导者最核心的工作就是创造和管理文化（组织文化研究的奠基作）
-- 《The Fifth Discipline 第五项修炼》— Peter Senge — 学习型组织：自我超越、心智模型、共同愿景、团队学习，再用「系统思考」这第五项把前四项串起来；啤酒游戏说明，系统结构会让每个理性的人一起制造灾难（与《Thinking in Systems》相通，但落在组织上）
-- 《Overcoming Organizational Defenses》— Chris Argyris — 单环学习只改做法，双环学习连背后的目标与假设一起改；组织为了躲开尴尬与威胁，会形成一整套「大家默契回避、且回避本身也不许讨论」的防卫惯例，于是越聪明的人越学不会（**并入** Argyris 1991 年 HBR 名文《Teaching Smart People How to Learn》与他和 Schön 的「信奉理论 vs 使用理论」）
-- 《The Fearless Organization 无畏的组织》— Amy C. Edmondson — 心理安全感：团队里的人敢不敢说真话、提问题、承认错误而不怕被惩罚；她最初发现「好团队上报的差错反而更多」——不是犯错更多，而是更敢说（Google「亚里士多德计划」把它列为高效团队第一因素）
-- 《An Evolutionary Theory of Economic Change 经济变迁的演化理论》— Richard R. Nelson & Sidney G. Winter — 组织惯例（routines）就是组织的基因与记忆：企业不是在每个时刻做最优计算，而是按惯例运行、靠搜寻改良、在市场里被选择——「组织习惯」这个学术概念的源头（最硬核的一本）
+- ✓ 《Organizational Culture and Leadership 组织文化与领导力》— Edgar H. Schein — 文化有三层：看得见的人造物、嘴上宣称的价值观、没人说出口的基本假设——真正驱动组织行为的是最底下那层，而领导者最核心的工作就是创造和管理文化（组织文化研究的奠基作）
+- ✓ 《The Fifth Discipline 第五项修炼》— Peter Senge — 学习型组织：自我超越、心智模型、共同愿景、团队学习，再用「系统思考」这第五项把前四项串起来；啤酒游戏说明，系统结构会让每个理性的人一起制造灾难（与《Thinking in Systems》相通，但落在组织上）
+- ✓ 《Overcoming Organizational Defenses》— Chris Argyris — 单环学习只改做法，双环学习连背后的目标与假设一起改；组织为了躲开尴尬与威胁，会形成一整套「大家默契回避、且回避本身也不许讨论」的防卫惯例，于是越聪明的人越学不会（**并入** Argyris 1991 年 HBR 名文《Teaching Smart People How to Learn》与他和 Schön 的「信奉理论 vs 使用理论」）
+- ✓ 《The Fearless Organization 无畏的组织》— Amy C. Edmondson — 心理安全感：团队里的人敢不敢说真话、提问题、承认错误而不怕被惩罚；她最初发现「好团队上报的差错反而更多」——不是犯错更多，而是更敢说（Google「亚里士多德计划」把它列为高效团队第一因素）
+- ✓ 《An Evolutionary Theory of Economic Change 经济变迁的演化理论》— Richard R. Nelson & Sidney G. Winter — 组织惯例（routines）就是组织的基因与记忆：企业不是在每个时刻做最优计算，而是按惯例运行、靠搜寻改良、在市场里被选择——「组织习惯」这个学术概念的源头（最硬核的一本）
 
 <!-- 书店畅销台（BigCat 2026-10 拍照补入；Atomic Habits 已有，其 Workbook 是配套练习册不另列） -->
-- 《The Let Them Theory》— Mel Robbins — 「Let Them」：别人怎么想、怎么做，让他们去；「Let Me」：把精力收回到自己能控制的那一半——一句话的边界感与控制二分法
-- 《Inner Excellence》— Jim Murphy — 前职业棒球手、表现教练：卓越表现的瓶颈不在技术而在内心，恐惧与自我（ego）是最大的干扰，先练心再练技（**并入**同作者 2026 年新书《The Best Possible Life》：同一套内在修炼从赛场扩到整个人生）
-- 《The Anxious Generation 焦虑的一代》— Jonathan Haidt — 2010 年代初起，「玩耍型童年」被「手机型童年」替换，青少年焦虑与抑郁随之陡升；他给出四条集体对策（写时务必把 Candice Odgers 等人对因果证据的批评一并讲透）
-- 《Things No One Taught Us About Love》— Vex King — 健康的关系先从和自己的关系开始：自爱、边界与依恋模式（**并入**同作者《You Can't Please Everyone》：不再为别人的认可而活——同一套自我价值论换个场景）
-- 《Notes on Being a Man》— Scott Galloway — 年轻男性在教育、工作、关系上集体掉队：一个父亲兼商学教授写给男孩的「怎样成为一个男人」
-- 《Vibe: The Secrets of Strong Connections in a Lonely World》— Adam Grant — 两个人之间的「化学反应」不是玄学：在越来越孤独的时代，相似不是团结的前提，亲近也未必需要很久（2026-10 新书、尚未过时间关）
+- ✓ 《The Let Them Theory》— Mel Robbins — 「Let Them」：别人怎么想、怎么做，让他们去；「Let Me」：把精力收回到自己能控制的那一半——一句话的边界感与控制二分法
+- ✓ 《Inner Excellence》— Jim Murphy — 前职业棒球手、表现教练：卓越表现的瓶颈不在技术而在内心，恐惧与自我（ego）是最大的干扰，先练心再练技（**并入**同作者 2026 年新书《The Best Possible Life》：同一套内在修炼从赛场扩到整个人生）
+- ✓ 《The Anxious Generation 焦虑的一代》— Jonathan Haidt — 2010 年代初起，「玩耍型童年」被「手机型童年」替换，青少年焦虑与抑郁随之陡升；他给出四条集体对策（写时务必把 Candice Odgers 等人对因果证据的批评一并讲透）
+- ✓ 《Things No One Taught Us About Love》— Vex King — 健康的关系先从和自己的关系开始：自爱、边界与依恋模式（**并入**同作者《You Can't Please Everyone》：不再为别人的认可而活——同一套自我价值论换个场景）
+- ✓ 《Notes on Being a Man》— Scott Galloway — 年轻男性在教育、工作、关系上集体掉队：一个父亲兼商学教授写给男孩的「怎样成为一个男人」
+- ✓ 《Vibe: The Secrets of Strong Connections in a Lonely World》— Adam Grant — 两个人之间的「化学反应」不是玄学：在越来越孤独的时代，相似不是团结的前提，亲近也未必需要很久（2026-10 新书、尚未过时间关）
 
 <!-- 罗伯特·格林（清单外）：三本各成一条——《人性的法则》原并入《48 法则》（已发布页里有一节），2026-10-31 BigCat 定为单列 -->
-- 《The 48 Laws of Power 权力的 48 条法则》— Robert Greene — 从三千年宫廷、战争与商场史例里提炼的权力游戏「不道德说明书」：如「永远不要让主人黯然失色」「隐藏你的意图」——读它是为了看懂别人在对你用什么招（**并入**同作者《The Laws of Human Nature 人性的法则》：把「怎么玩权力」翻成「为什么人会这样」——非理性、自恋、角色扮演与压抑的阴暗面，同一套看人的眼光往内转，一节可讲清；写时须把它被奉为「操纵手册」的道德争议与史例挑拣的问题一并讲透）
-- 《The Laws of Human Nature 人性的法则》— Robert Greene — 《48 法则》讲权力游戏的招式，这本讲招式为什么对人有效，再把同一套看人的眼光转向自己：非理性、自恋、角色面具、嫉妒、短视、群体从众与「阴影」——十八条人性法则的核心是「先看清自己身上的这些东西」。（《48 法则》页〔48-laws-of-power-read971〕已用一节概述过它：本篇不重复权谋框架，重心放在自省一侧，并互相链接；同样须讲清史例挑拣与心理学证据薄弱的批评）
-- 《Mastery 专精》— Robert Greene — 大师不是天才而是路径：找到「人生使命」→ 甘当学徒、服从现实 → 吸收导师的力量 → 创造-主动期 → 直觉与理性融合的大师境界；用达·芬奇、达尔文等人的成长史拆开这条路（与《48 法则》不是同一个命题：一本讲博弈，一本讲修炼，故分列）
+- ✓ 《The 48 Laws of Power 权力的 48 条法则》— Robert Greene — 从三千年宫廷、战争与商场史例里提炼的权力游戏「不道德说明书」：如「永远不要让主人黯然失色」「隐藏你的意图」——读它是为了看懂别人在对你用什么招（已发布页 read971 曾用一节概述同作者《The Laws of Human Nature 人性的法则》，后于 2026-10-31 将其单列见下条；写时须把它被奉为「操纵手册」的道德争议与史例挑拣的问题一并讲透）
+- ✓ 《The Laws of Human Nature 人性的法则》— Robert Greene — 《48 法则》讲权力游戏的招式，这本讲招式为什么对人有效，再把同一套看人的眼光转向自己：非理性、自恋、角色面具、嫉妒、短视、群体从众与「阴影」——十八条人性法则的核心是「先看清自己身上的这些东西」。（《48 法则》页〔48-laws-of-power-read971〕已用一节概述过它：本篇不重复权谋框架，重心放在自省一侧，并互相链接；同样须讲清史例挑拣与心理学证据薄弱的批评）
+- ✓ 《Mastery 专精》— Robert Greene — 大师不是天才而是路径：找到「人生使命」→ 甘当学徒、服从现实 → 吸收导师的力量 → 创造-主动期 → 直觉与理性融合的大师境界；用达·芬奇、达尔文等人的成长史拆开这条路（与《48 法则》不是同一个命题：一本讲博弈，一本讲修炼，故分列）
 
 <!-- AI 与长期主义新书（清单外）：未过时间关，故不进主清单；index 里分别归入「经济·社会·公共议题」「认知·语言·思想」「哲学·人生·传记」 -->
-- 《The Coming Wave 浪潮将至》— Mustafa Suleyman — AI 与合成生物学同时到来：「遏制」几乎做不到又必须做到——技术扩散之间那条窄路
-- 《Human Compatible 人类相容》— Stuart Russell — 别让 AI 确定地知道我们要什么：把对人类偏好的不确定性写进目标，才是对齐的正路（AI 教科书作者的方案）
-- 《The Alignment Problem 对齐问题》— Brian Christian — 从 COMPAS 量刑到奖励黑客：机器学到的从来不是我们以为在教的东西——对齐问题的工程史
-- 《If Anyone Builds It, Everyone Dies》— Eliezer Yudkowsky & Nate Soares — 超级智能悲观论的最强版本：为什么「造出来就完了」，以及这条论证链哪一环最可疑（与 #80《超级智能》对读）
-- 《What We Owe the Future 我们欠未来什么》— William MacAskill — 长期主义：未来的人也是人，此刻的选择可能把价值锁定上千年（**并入** Toby Ord《The Precipice 危崖》对存在性风险的量化——同一体系，一节讲清；写时一并讲 SBF/FTX 之后长期主义受到的批评）
+- ✓ 《The Coming Wave 浪潮将至》— Mustafa Suleyman — AI 与合成生物学同时到来：「遏制」几乎做不到又必须做到——技术扩散之间那条窄路
+- ✓ 《Human Compatible 人类相容》— Stuart Russell — 别让 AI 确定地知道我们要什么：把对人类偏好的不确定性写进目标，才是对齐的正路（AI 教科书作者的方案）
+- ✓ 《The Alignment Problem 对齐问题》— Brian Christian — 从 COMPAS 量刑到奖励黑客：机器学到的从来不是我们以为在教的东西——对齐问题的工程史
+- ✓ 《If Anyone Builds It, Everyone Dies》— Eliezer Yudkowsky & Nate Soares — 超级智能悲观论的最强版本：为什么「造出来就完了」，以及这条论证链哪一环最可疑（与 #80《超级智能》对读）
+- ✓ 《What We Owe the Future 我们欠未来什么》— William MacAskill — 长期主义：未来的人也是人，此刻的选择可能把价值锁定上千年（**并入** Toby Ord《The Precipice 危崖》对存在性风险的量化——同一体系，一节讲清；写时一并讲 SBF/FTX 之后长期主义受到的批评）
 
 <!-- 杰弗瑞·菲佛（清单外）：《Power》read972 之外单列三本——都与「权力」不是同一个命题 -->
-- 《The Knowing-Doing Gap 知行差距》— Jeffrey Pfeffer & Robert I. Sutton — 公司不缺知识缺行动：拿开会和报告冒充做事、拿过去的做法冒充思考、恐惧让人不敢动、指标挤掉判断、内部竞争把同事变成对手（**并入**两人 2006 年《Hard Facts》的「循证管理」：管理决策也该像医学一样看证据，而不是看流行、看直觉）
-- 《Leadership BS》— Jeffrey Pfeffer — 领导力产业年年宣讲谦逊、真诚、讲真话、信任、关怀下属，可真实的领导者很少如此、员工满意度也没因此变好——与其信这套说法，不如研究领导者实际在做什么
-- 《Dying for a Paycheck》— Jeffrey Pfeffer — 工作本身在杀人：长工时、工作不安全感、工作与家庭冲突等压力源，在美国每年与数以万计的死亡和巨额医疗支出相关；企业对员工健康的伤害应当像环境污染一样被计量
+- ✓ 《The Knowing-Doing Gap 知行差距》— Jeffrey Pfeffer & Robert I. Sutton — 公司不缺知识缺行动：拿开会和报告冒充做事、拿过去的做法冒充思考、恐惧让人不敢动、指标挤掉判断、内部竞争把同事变成对手（**并入**两人 2006 年《Hard Facts》的「循证管理」：管理决策也该像医学一样看证据，而不是看流行、看直觉）
+- ✓ 《Leadership BS》— Jeffrey Pfeffer — 领导力产业年年宣讲谦逊、真诚、讲真话、信任、关怀下属，可真实的领导者很少如此、员工满意度也没因此变好——与其信这套说法，不如研究领导者实际在做什么
+- ✓ 《Dying for a Paycheck》— Jeffrey Pfeffer — 工作本身在杀人：长工时、工作不安全感、工作与家庭冲突等压力源，在美国每年与数以万计的死亡和巨额医疗支出相关；企业对员工健康的伤害应当像环境污染一样被计量
 
 <!-- 「把现实直白拆开」一路（清单外，BigCat 2026-11 补入；与 #42《君主论》、菲佛 read972、格林 read971 同一路数） -->
-- 《Moral Mazes 道德迷宫》— Robert Jackall — 社会学家在美国大公司里做多年田野：升迁靠的是被上级当成「自己人」，「公司里什么是对的，就是你上面那个人想要你做的」——科层制如何把道德变成一种向上看的眼色
-- 《The Elephant in the Brain 脑中的大象》— Kevin Simler & Robin Hanson — 送礼、上学、看病、慈善、发表意见：我们宣称的动机和真实动机不一样，真实的多半是地位与结盟，而且大脑把它藏得连自己都看不见
-- 《The Dictator's Handbook 独裁者手册》— Bruce Bueno de Mesquita & Alastair Smith — 「选择人理论」：领导者只需讨好那一小撮能让他下台的人（获胜联盟），这群人越小，他就越可以不顾其他所有人——独裁者、CEO、民选领袖用的是同一套逻辑
-- 《Bullshit Jobs 毫无意义的工作》— David Graeber — 大量白领工作连做的人自己都觉得没有意义：跟班、打手、补锅匠、打勾者、监工五种类型，以及为什么系统偏偏需要它们（与 #157《人类新史》同作者，但不同命题）
-- 《Seeing Like a State 国家的视角》— James C. Scott — 国家要统治就得先让社会「可读」：统一姓氏、划方格的城市、单一树种的人工林；当这种简化与「极端现代主义」的自信、不受制约的权力合在一起，就酿成大灾难，而被抹掉的正是地方性的实践知识（mētis）
-- 《The Status Game 地位游戏》— Will Storr — 人生是一场争夺地位的游戏，规则分三种：支配、德行、成就；理解你在玩哪一种，就理解了大半的愤怒、站队与意识形态（与《脑中的大象》对照读）
-- 《Skin in the Game 非对称风险》— Nassim Nicholas Taleb — 不承担后果的人不该有决策权：风险与收益的对称、少数派规则、林迪效应（#26《反脆弱》页已发布、未覆盖此书，故单列；已写为 skin-in-the-game-read994，index 上与 #26a/26b 同放「经济 · 决策」、显示为 Read 26c——文件名不改，routine 勿据此另写 read26c）
-- 《智慧书》(Oráculo manual y arte de prudencia) — 巴尔塔萨·葛拉西安 & 《箴言集》(Maximes) — 拉罗什富科 — 十七世纪两位「冷眼看人性」的格言家合为一条：葛拉西安教你在宫廷般的世界里如何审慎地处世与自保，拉罗什富科则揭穿「我们的美德，多半只是伪装起来的恶」（大意）、一切行为背后都有自爱（amour-propre）在作祟——一个教你怎么活，一个告诉你人为什么这样活
-- 《The Source: Open Your Mind, Change Your Life》— Tara Swart — 神经科学家讲「显化」：用神经可塑性、注意力过滤与行动板，把「心想事成」翻译成大脑如何筛选机会、如何被反复练习重塑（**并入**同作者 2025 年《The Signs》：相信直觉、读懂生活给你的信号，同一套主张；写时务必把「借神经科学外衣包装吸引力法则」这一批评与证据强度讲透）
-- 《Neuroscience for Leadership: Harnessing the Brain Gain Advantage》— Tara Swart, Kitty Chisholm & Paul Brown — 领导力的硬件是大脑：睡眠、营养、压力与情绪怎样直接改变判断与决策，以及神经可塑性意味着领导者的大脑可以被训练（与上一条《The Source》同作者，但讲的是脑科学在管理上的应用，不是「显化」，故分列）
-- 《The Untethered Soul 不羁的灵魂》— Michael A. Singer — 你不是脑子里那个喋喋不休的声音，而是听见它的「觉察者」；痛苦来自抓住体验不放、堆成心结（samskara），解脱就是在它升起时放松、让它流过（**并入**同作者自传《The Surrender Experiment 臣服实验》：对生活送来的一切说「好」，一个隐居冥想者如何因此意外建起一家上市公司、又卷入联邦调查——理论付诸实践的那一半；写时须讲清灵性主张缺乏实证、「臣服」被滥用成逃避的风险，可与《为什么佛学是真的》对照）
+- ✓ 《Moral Mazes 道德迷宫》— Robert Jackall — 社会学家在美国大公司里做多年田野：升迁靠的是被上级当成「自己人」，「公司里什么是对的，就是你上面那个人想要你做的」——科层制如何把道德变成一种向上看的眼色
+- ✓ 《The Elephant in the Brain 脑中的大象》— Kevin Simler & Robin Hanson — 送礼、上学、看病、慈善、发表意见：我们宣称的动机和真实动机不一样，真实的多半是地位与结盟，而且大脑把它藏得连自己都看不见
+- ✓ 《The Dictator's Handbook 独裁者手册》— Bruce Bueno de Mesquita & Alastair Smith — 「选择人理论」：领导者只需讨好那一小撮能让他下台的人（获胜联盟），这群人越小，他就越可以不顾其他所有人——独裁者、CEO、民选领袖用的是同一套逻辑
+- ✓ 《Bullshit Jobs 毫无意义的工作》— David Graeber — 大量白领工作连做的人自己都觉得没有意义：跟班、打手、补锅匠、打勾者、监工五种类型，以及为什么系统偏偏需要它们（与 #157《人类新史》同作者，但不同命题）
+- ✓ 《Seeing Like a State 国家的视角》— James C. Scott — 国家要统治就得先让社会「可读」：统一姓氏、划方格的城市、单一树种的人工林；当这种简化与「极端现代主义」的自信、不受制约的权力合在一起，就酿成大灾难，而被抹掉的正是地方性的实践知识（mētis）
+- ✓ 《The Status Game 地位游戏》— Will Storr — 人生是一场争夺地位的游戏，规则分三种：支配、德行、成就；理解你在玩哪一种，就理解了大半的愤怒、站队与意识形态（与《脑中的大象》对照读）
+- ✓ 《Skin in the Game 非对称风险》— Nassim Nicholas Taleb — 不承担后果的人不该有决策权：风险与收益的对称、少数派规则、林迪效应（#26《反脆弱》页已发布、未覆盖此书，故单列；已写为 skin-in-the-game-read994，index 上与 #26a/26b 同放「经济 · 决策」、显示为 Read 26c——文件名不改，routine 勿据此另写 read26c）
+- ✓ 《智慧书》(Oráculo manual y arte de prudencia) — 巴尔塔萨·葛拉西安 & 《箴言集》(Maximes) — 拉罗什富科 — 十七世纪两位「冷眼看人性」的格言家合为一条：葛拉西安教你在宫廷般的世界里如何审慎地处世与自保，拉罗什富科则揭穿「我们的美德，多半只是伪装起来的恶」（大意）、一切行为背后都有自爱（amour-propre）在作祟——一个教你怎么活，一个告诉你人为什么这样活
+- ✓ 《The Source: Open Your Mind, Change Your Life》— Tara Swart — 神经科学家讲「显化」：用神经可塑性、注意力过滤与行动板，把「心想事成」翻译成大脑如何筛选机会、如何被反复练习重塑（**并入**同作者 2025 年《The Signs》：相信直觉、读懂生活给你的信号，同一套主张；写时务必把「借神经科学外衣包装吸引力法则」这一批评与证据强度讲透）
+- ✓ 《Neuroscience for Leadership: Harnessing the Brain Gain Advantage》— Tara Swart, Kitty Chisholm & Paul Brown — 领导力的硬件是大脑：睡眠、营养、压力与情绪怎样直接改变判断与决策，以及神经可塑性意味着领导者的大脑可以被训练（与上一条《The Source》同作者，但讲的是脑科学在管理上的应用，不是「显化」，故分列）
+- ✓ 《The Untethered Soul 不羁的灵魂》— Michael A. Singer — 你不是脑子里那个喋喋不休的声音，而是听见它的「觉察者」；痛苦来自抓住体验不放、堆成心结（samskara），解脱就是在它升起时放松、让它流过（**并入**同作者自传《The Surrender Experiment 臣服实验》：对生活送来的一切说「好」，一个隐居冥想者如何因此意外建起一家上市公司、又卷入联邦调查——理论付诸实践的那一半；写时须讲清灵性主张缺乏实证、「臣服」被滥用成逃避的风险，可与《为什么佛学是真的》对照）
 
 <!-- 佛学 · 灵性 · 内在（清单外，BigCat 2026-11 开此板块；与《不羁的灵魂》read979、《为什么佛学是真的》read956 同区。灵性类主张多来自体验而非实证，写时批评一节须讲清证据边界） -->
-- 《The Power of Now 当下的力量》— Eckhart Tolle — 你不是你的念头：痛苦来自对过去与未来的执着，把注意力放回当下就是出路；积压的旧情绪会自己活过来，他称之为「痛苦之身」（pain-body）（**并入**同作者《A New Earth 新世界》：把同一套觉察从个人扩到「小我」如何驱动关系与社会）
-- 《When Things Fall Apart 当生命陷落时》— Pema Chödrön — 藏传佛教比丘尼教你在崩溃时不逃、不抓，而是靠近痛苦、待在无常的不确定里：无根基（groundlessness）本身就是修行的地面
-- 《Radical Acceptance 全然接受》— Tara Brach — 心理学家兼冥想老师：「不够好」的恍惚感如何困住人，以及用 RAIN（觉察、允许、探究、滋养）带着慈悲接纳自己——灵性与心理治疗之间的一座桥
-- 《Zen Mind, Beginner's Mind 禅者的初心》— Shunryu Suzuki — 把禅带到美国的经典小书：「初学者的心里有许多可能，专家的心里却很少」（大意）；坐禅不是为了得到什么，修行本身就是开悟的表现
-- 《The Miracle of Mindfulness 正念的奇迹》— Thich Nhat Hanh — 洗碗时就只是洗碗：最朴素的正念入门，用呼吸把散乱的心带回眼前这一件事
-- 《Loving What Is 一念之转》— Byron Katie — 用四个问题加一个「反转」去拷问让你痛苦的念头：「这是真的吗？」——让你受苦的不是现实，而是你和现实争辩
-- 《The Wisdom of Insecurity 不安的智慧》— Alan Watts — 越想抓住安全感就越焦虑：「逆向法则」（backwards law）——追求确定是痛苦之源，接受无常反而得到平静；西方最会讲东方思想的人之一
-- 《Waking Up 觉醒》— Sam Harris — 神经科学家写「没有宗教的灵性」：冥想可以让人直接看穿「自我」是个幻觉，而这不需要任何信仰（与《为什么佛学是真的》同一座科学-灵性之桥）
+- ✓ 《The Power of Now 当下的力量》— Eckhart Tolle — 你不是你的念头：痛苦来自对过去与未来的执着，把注意力放回当下就是出路；积压的旧情绪会自己活过来，他称之为「痛苦之身」（pain-body）（**并入**同作者《A New Earth 新世界》：把同一套觉察从个人扩到「小我」如何驱动关系与社会）
+- ✓ 《When Things Fall Apart 当生命陷落时》— Pema Chödrön — 藏传佛教比丘尼教你在崩溃时不逃、不抓，而是靠近痛苦、待在无常的不确定里：无根基（groundlessness）本身就是修行的地面
+- ✓ 《Radical Acceptance 全然接受》— Tara Brach — 心理学家兼冥想老师：「不够好」的恍惚感如何困住人，以及用 RAIN（觉察、允许、探究、滋养）带着慈悲接纳自己——灵性与心理治疗之间的一座桥
+- ✓ 《Zen Mind, Beginner's Mind 禅者的初心》— Shunryu Suzuki — 把禅带到美国的经典小书：「初学者的心里有许多可能，专家的心里却很少」（大意）；坐禅不是为了得到什么，修行本身就是开悟的表现
+- ✓ 《The Miracle of Mindfulness 正念的奇迹》— Thich Nhat Hanh — 洗碗时就只是洗碗：最朴素的正念入门，用呼吸把散乱的心带回眼前这一件事
+- ✓ 《Loving What Is 一念之转》— Byron Katie — 用四个问题加一个「反转」去拷问让你痛苦的念头：「这是真的吗？」——让你受苦的不是现实，而是你和现实争辩
+- ✓ 《The Wisdom of Insecurity 不安的智慧》— Alan Watts — 越想抓住安全感就越焦虑：「逆向法则」（backwards law）——追求确定是痛苦之源，接受无常反而得到平静；西方最会讲东方思想的人之一
+- ✓ 《Waking Up 觉醒》— Sam Harris — 神经科学家写「没有宗教的灵性」：冥想可以让人直接看穿「自我」是个幻觉，而这不需要任何信仰（与《为什么佛学是真的》同一座科学-灵性之桥）
 
 <!-- 纳瓦尔书单（清单外，取自《纳瓦尔宝典》书末「Naval's Recommended Reading」；主清单另有 #159–163） -->
-- 《The Rational Optimist 理性乐观派》— Matt Ridley — 繁荣来自交换与专业化：当「想法开始交配」，人类就进入了复利式的进步（**并入**同作者《The Evolution of Everything 自下而上》：从语言、货币到技术，秩序多半是自发演化出来的，不是被设计的）
-- 《The Red Queen 红色皇后》— Matt Ridley — 有性生殖为什么存在：为了跑赢寄生虫的军备竞赛（「红皇后」效应），以及性选择如何塑造了人性（**并入**同作者《The Origins of Virtue 美德的起源》讲合作与互惠的演化、《Genome 基因组》用 23 对染色体讲人类基因）
-- 《The Sovereign Individual 主权个人》— James Dale Davidson & William Rees-Mogg — 1997 年的预言：信息技术会改变暴力与财富的「大政治」，削弱民族国家、让个人像主权实体一样跨国流动（书中对加密货币式「网络现金」的预言常被引用；写时须对照哪些应验了、哪些没有）
-- 《The Book of Life 生命之书》— Jiddu Krishnamurti — 从他的演讲和著作中摘编的每日一篇：不依靠任何导师、教条或方法，时时直接看清自己的心（**并入**《Total Freedom 全然的自由》，纳瓦尔说那是「更进阶」的选集）
-- 《The Book of Secrets 秘密之书》— Osho — 对古代密续文本《维格亚纳·拜拉瓦》中 112 种冥想法的逐条讲解：冥想不是一种技术而是一百多种，挑那个对你起作用的（写时须如实交代奥修运动在俄勒冈的争议与丑闻）
-- 《The Way to Love》— Anthony de Mello — 耶稣会神父的最后默想：我们以为的爱多半是执着，醒来就是看清自己的依附与程序（写时须交代梵蒂冈 1998 年对其著作的警示）
-- 《How to Change Your Mind 如何改变你的心智》— Michael Pollan — 迷幻药研究的复兴：裸盖菇素与 LSD 如何「安静」默认模式网络、消解自我感，以及它在抑郁、成瘾与临终焦虑治疗上的证据（写时须讲清样本小、盲法难等局限）
-- 《Stories of Your Life and Others 你一生的故事》— Ted Chiang — 每一篇科幻都是一次思想实验：学会一门外星语言就改变了对时间的感知（改编为电影《降临》），一个人的智力被无限提升会怎样（纳瓦尔最爱的《领悟》）（**并入**同作者《Exhalation 呼吸》：热力学与自由意志的寓言）
-- 《Snow Crash 雪崩》— Neal Stephenson — 1992 年发明了「元宇宙」这个词：一种能感染大脑的古苏美尔语言病毒，在虚拟世界与支离破碎的公司化美国之间穿行（**并入**同作者《The Diamond Age 钻石时代》：纳米技术与一本会教人的书）
-- 《倦怠社会》(Müdigkeitsgesellschaft / The Burnout Society) — 韩炳哲 — 规训社会的「你应该」变成了功绩社会的「你能够」：没有人逼你，是你自己剥削自己，于是抑郁、过劳与注意力涣散成了这个时代的病（**并入**同作者《精神政治学》(Psychopolitik)：新自由主义不再压制自由，而是利用自由来统治；写时可对照 read12 福柯的规训社会，并讲清对其论证偏思辨、缺少经验证据的批评）
-- 《What Got You Here Won't Get You There 习惯力》— Marshall Goldsmith — 高管教练的观察：把你带到今天的，往往不是你的成功习惯，而是「尽管有」那些坏习惯；越往上走，问题越不在能力而在人际行为——二十个毁掉成功者的习惯（太想赢、总要加一点价值、急于评判、不肯认错、不说谢谢……），以及「前馈」（feedforward）和公开道歉、请人监督的改变方法（**并入**同作者《Triggers 自律力》：环境如何触发行为，以及每日「主动问题」自查）
+- ✓ 《The Rational Optimist 理性乐观派》— Matt Ridley — 繁荣来自交换与专业化：当「想法开始交配」，人类就进入了复利式的进步（**并入**同作者《The Evolution of Everything 自下而上》：从语言、货币到技术，秩序多半是自发演化出来的，不是被设计的）
+- ✓ 《The Red Queen 红色皇后》— Matt Ridley — 有性生殖为什么存在：为了跑赢寄生虫的军备竞赛（「红皇后」效应），以及性选择如何塑造了人性（**并入**同作者《The Origins of Virtue 美德的起源》讲合作与互惠的演化、《Genome 基因组》用 23 对染色体讲人类基因）
+- ✓ 《The Sovereign Individual 主权个人》— James Dale Davidson & William Rees-Mogg — 1997 年的预言：信息技术会改变暴力与财富的「大政治」，削弱民族国家、让个人像主权实体一样跨国流动（书中对加密货币式「网络现金」的预言常被引用；写时须对照哪些应验了、哪些没有）
+- ✓ 《The Book of Life 生命之书》— Jiddu Krishnamurti — 从他的演讲和著作中摘编的每日一篇：不依靠任何导师、教条或方法，时时直接看清自己的心（**并入**《Total Freedom 全然的自由》，纳瓦尔说那是「更进阶」的选集）
+- ✓ 《The Book of Secrets 秘密之书》— Osho — 对古代密续文本《维格亚纳·拜拉瓦》中 112 种冥想法的逐条讲解：冥想不是一种技术而是一百多种，挑那个对你起作用的（写时须如实交代奥修运动在俄勒冈的争议与丑闻）
+- ✓ 《The Way to Love》— Anthony de Mello — 耶稣会神父的最后默想：我们以为的爱多半是执着，醒来就是看清自己的依附与程序（写时须交代梵蒂冈 1998 年对其著作的警示）
+- ✓ 《How to Change Your Mind 如何改变你的心智》— Michael Pollan — 迷幻药研究的复兴：裸盖菇素与 LSD 如何「安静」默认模式网络、消解自我感，以及它在抑郁、成瘾与临终焦虑治疗上的证据（写时须讲清样本小、盲法难等局限）
+- ✓ 《Stories of Your Life and Others 你一生的故事》— Ted Chiang — 每一篇科幻都是一次思想实验：学会一门外星语言就改变了对时间的感知（改编为电影《降临》），一个人的智力被无限提升会怎样（纳瓦尔最爱的《领悟》）（**并入**同作者《Exhalation 呼吸》：热力学与自由意志的寓言）
+- ✓ 《Snow Crash 雪崩》— Neal Stephenson — 1992 年发明了「元宇宙」这个词：一种能感染大脑的古苏美尔语言病毒，在虚拟世界与支离破碎的公司化美国之间穿行（**并入**同作者《The Diamond Age 钻石时代》：纳米技术与一本会教人的书）
+- ✓ 《倦怠社会》(Müdigkeitsgesellschaft / The Burnout Society) — 韩炳哲 — 规训社会的「你应该」变成了功绩社会的「你能够」：没有人逼你，是你自己剥削自己，于是抑郁、过劳与注意力涣散成了这个时代的病（**并入**同作者《精神政治学》(Psychopolitik)：新自由主义不再压制自由，而是利用自由来统治；写时可对照 read12 福柯的规训社会，并讲清对其论证偏思辨、缺少经验证据的批评）
+- ✓ 《What Got You Here Won't Get You There 习惯力》— Marshall Goldsmith — 高管教练的观察：把你带到今天的，往往不是你的成功习惯，而是「尽管有」那些坏习惯；越往上走，问题越不在能力而在人际行为——二十个毁掉成功者的习惯（太想赢、总要加一点价值、急于评判、不肯认错、不说谢谢……），以及「前馈」（feedforward）和公开道歉、请人监督的改变方法（**并入**同作者《Triggers 自律力》：环境如何触发行为，以及每日「主动问题」自查）
 
 <!-- 神经领导力 · 情绪与大脑（清单外，2026-12 BigCat 补入；与 Tara Swart《Neuroscience for Leadership》read1007 同一路） -->
-- 《Your Brain at Work 效率脑科学》— David Rock — 「神经领导力」一词的提出者：前额叶是一个容量很小的「舞台」，一次只能放下几件事；SCARF 模型——地位、确定性、自主、关系、公平受威胁时，大脑转入防御（写时须讲清 SCARF 缺少直接实验验证、神经领导力常把初步脑科学讲得太满）
-- 《Emotional Intelligence 情商》— Daniel Goleman — 智商之外的另一套能力：认识和管理自己的情绪、读懂别人的情绪；杏仁核「劫持」理性的机制（**并入**同作者与 Boyatzis、McKee 合著的《Primal Leadership 情商领导力》：领导者的情绪会在团队里传染；写时须讲清 EI 作为构念与测量的学术争议，以及「杏仁核劫持」被后来的情绪研究挑战）
+- ✓ 《Your Brain at Work 效率脑科学》— David Rock — 「神经领导力」一词的提出者：前额叶是一个容量很小的「舞台」，一次只能放下几件事；SCARF 模型——地位、确定性、自主、关系、公平受威胁时，大脑转入防御（写时须讲清 SCARF 缺少直接实验验证、神经领导力常把初步脑科学讲得太满）
+- ✓ 《Emotional Intelligence 情商》— Daniel Goleman — 智商之外的另一套能力：认识和管理自己的情绪、读懂别人的情绪；杏仁核「劫持」理性的机制（**并入**同作者与 Boyatzis、McKee 合著的《Primal Leadership 情商领导力》：领导者的情绪会在团队里传染；写时须讲清 EI 作为构念与测量的学术争议，以及「杏仁核劫持」被后来的情绪研究挑战）
 - 《How Emotions Are Made 情绪是如何产生的》— Lisa Feldman Barrett — 情绪不是杏仁核里预装好的回路，而是大脑根据身体信号与过往经验「建构」出来的预测（情绪建构论）；正好用来对照戈尔曼的经典情绪观
 - 《Brain Rules 让大脑自由》— John Medina — 十二条大脑规律：运动提升认知、睡眠影响学习、压力伤害记忆、视觉压倒其他感官……再落到工作与学习的设计上（写时须核对每条规律背后的证据强度，部分说法后来被认为说宽了）
+
+<!-- 2024–2025 前沿科研与诺奖级综合（清单外，2026-12 审计精补；未过时间关故放清单外） -->
+- 《Two Paths to Prosperity: Culture and Institutions in Europe and China, 1000–2000》— Avner Greif, Joel Mokyr & Guido Tabellini — 2025 年 11 月新书（合著者莫基尔获 2025 诺贝尔经济学奖）：用「宗族血缘合作（中国）vs 非血缘法人社团与思想市场（欧洲）」的千年制度-文化模型重写东西方大分流，正面拧合 #4《枪炮》、#21《乡土中国》、#22《万历十五年》、#134《国家为什么会失败》与 #154《WEIRD》（写时须交代学界对其「宗族 vs 社团」二分法是否低估明清商业组织与近代东亚追赶的讨论）
+- 《How Life Works: A User's Guide to the New Biology》— Philip Ball — 2023 年 11 月美版 / 2024 国际版：系统综合 21 世纪后基因组实验生物学革命，正面拆解「DNA＝蓝图 / 基因决定论」旧范式——基因调控网络、固有无序蛋白、细胞级因果涌现与生物电形态发生场（Michael Levin），为站内 #122《生命是什么？》、#141《双螺旋》与 #2《自私的基因》完成跨越半个世纪的范式更新
+- 《Why We Die: The New Science of Aging and the Quest for Immortality》— Venki Ramakrishnan — 2024 年 3 月新书（2009 诺贝尔化学奖得主、前英国皇家学会会长）：从端粒、蛋白稳态、细胞衰老、mTOR 与细胞重编程拆解衰老的分子机制与抗癌进化权衡，并对硅谷逆龄/永生热潮给出冷静的分子生物学基准（为站内「健康 · 长寿 · 身体」区 5 本临床/实操书压舱校准）
