@@ -373,3 +373,14 @@ BigCat 人工维护的「值得逐本精读」清单。routine 每次挑**编号
 - 《On Intelligence 人工智能的未来》— Jeff Hawkins — 智能的本质是预测：新皮层用同一套算法存储序列记忆、不断预测下一刻会发生什么（「记忆-预测框架」）（**并入**同作者《A Thousand Brains 千脑智能》：每一个皮层柱都用「参考框架」建立一个完整的世界模型，成千上万个模型投票形成感知）
 - 《The Brain: The Story of You 大脑的故事》— David Eagleman — 同名纪录片的配套书：你感知到的现实是大脑在黑暗颅骨里建构出来的，大部分决定发生在意识之外，大脑可塑到能「改写」自己，以及我们为什么如此依赖他人
 - 《Foundation 基地》— Isaac Asimov — 「心理史学」：个人不可预测，但足够大的人群可以被统计地预测；哈里·谢顿算出银河帝国必将崩溃，于是建立「基地」把黑暗期从三万年缩短到一千年——直到一个统计之外的个体「骡」出现（**并入**基地三部曲的《基地与帝国》《第二基地》）
+
+<!-- AI 时代的新书（清单外，BigCat 2026-12 补入；均为 2026 年新书、尚未过时间关，写时须注意它们还缺少长期检验） -->
+- 《Incorruptible 不可腐蚀》— Eric Ries — 《精益创业》作者的新命题：好公司变坏多半不是道德问题而是结构问题，成功本身像「财务引力」一样把公司拽离初心——以及靠治理结构把使命锁住的办法
+- 《Life at the Speed of Play 玩乐的速度》— Mark Pincus — Zynga 创始人讲怎么做出用户爱玩的产品：把「玩」当作产品与组织的速度引擎
+- 《The Algorithm 算法》— Jon McNeill — 前特斯拉总裁拆解马斯克在特斯拉用的五步法（质疑需求、删减、简化、加速、自动化），以及它在 lululemon、通用、SpaceX 的复用（可对照播客精读的 Musk 专题「第一性原理与五步算法」）
+- 《Open to Work 保持开放心态》— Ryan Roslansky & Aneesh Raman — LinkedIn CEO 与首席经济机会官：把你的工作拆成 AI 能独自做的、与 AI 一起做的、只有人能做的三类，再加一份 90 天行动计划
+- 《Runnin' Down a Dream 追逐梦想》— Bill Gurley — Benchmark 合伙人写职业满足感：怎样找到并追逐自己真正热爱的那一行，六条在所选职业里出类拔萃的原则
+- 《Super Nintendo 超级任天堂》— Keza MacDonald — 《卫报》游戏主编写任天堂：一家 1889 年做花札起家的京都公司，怎样靠「好玩」而不是技术领先一再翻身
+- 《Muskism 马斯克主义》— Quinn Slobodian & Ben Tarnoff — 不把马斯克当个人来读，而当作一套「后自由主义时代」的剧本：科技资本如何接管原本属于国家的基础设施与规则（可对照播客精读的 Musk 专题）
+- 《The Reverse Centaur's Guide to Life After AI 逆向半人马》— Cory Doctorow — 「半人马」是被机器辅助的人，「逆向半人马」是被迫给机器打下手的人；AI 的真正危险是一场让老板用不够好的系统替换工人的投机泡沫
+- 《Mattering 重要感》— Jennifer Breheny Wallace — 「我对别人重要」是一种基本需要：被看见、被依赖、被重视、被当作自己人、被体察，五个成分怎样在家庭、学校与工作中被给予或剥夺
